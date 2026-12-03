@@ -1,0 +1,520 @@
+row_index,buying,maint,doors,persons,lug_boot,safety,actual,hierarchical,matched_rule,weighted,weighted_score,weighted_reason
+1349,low,vhigh,3,more,big,high,acc,acc,H7,acc,205,score threshold
+1142,med,med,4,2,big,high,unacc,unacc,H2,unacc,,capacity of 2
+1214,med,low,2,more,big,high,vgood,vgood,H4,good,245,score threshold
+1225,med,low,3,4,small,med,acc,unacc,H6,acc,175,score threshold
+768,high,low,2,4,med,low,unacc,unacc,H1,unacc,,low safety
+22,vhigh,vhigh,2,more,med,med,unacc,unacc,H3,unacc,70,score threshold
+445,high,vhigh,2,4,med,med,unacc,unacc,H3,unacc,85,score threshold
+1519,low,med,2,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+581,high,high,3,4,med,high,acc,acc,H7,acc,160,score threshold
+952,med,vhigh,5more,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+570,high,high,3,2,med,low,unacc,unacc,H1,unacc,,low safety
+1650,low,low,3,2,med,low,unacc,unacc,H1,unacc,,low safety
+1468,low,high,4,4,small,med,acc,acc,H7,acc,170,score threshold
+977,med,high,2,2,med,high,unacc,unacc,H2,unacc,,capacity of 2
+1197,med,low,2,4,small,low,unacc,unacc,H1,unacc,,low safety
+935,med,vhigh,4,4,big,high,acc,acc,H7,acc,190,score threshold
+971,med,vhigh,5more,more,big,high,acc,acc,H7,acc,200,score threshold
+1102,med,med,2,more,med,med,acc,acc,H7,acc,170,score threshold
+1473,low,high,4,4,big,low,unacc,unacc,H1,unacc,,low safety
+1291,med,low,5more,more,med,med,good,good,H5,good,225,score threshold
+748,high,med,5more,more,small,med,unacc,acc,H7,acc,155,score threshold
+1406,low,high,2,2,small,high,unacc,unacc,H2,unacc,,capacity of 2
+1590,low,med,4,more,big,low,unacc,unacc,H1,unacc,,low safety
+1168,med,med,5more,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+74,vhigh,vhigh,4,more,small,high,unacc,unacc,H3,unacc,120,score threshold
+1348,low,vhigh,3,more,big,med,acc,acc,H7,acc,165,score threshold
+1283,med,low,5more,4,med,high,vgood,vgood,H4,vgood,255,score threshold
+1343,low,vhigh,3,more,small,high,acc,acc,H7,acc,175,score threshold
+472,high,vhigh,3,4,med,med,unacc,unacc,H3,unacc,95,score threshold
+1328,low,vhigh,3,2,med,high,unacc,unacc,H2,unacc,,capacity of 2
+1068,med,high,5more,4,big,low,unacc,unacc,H1,unacc,,low safety
+240,vhigh,med,2,more,big,low,unacc,unacc,H1,unacc,,low safety
+386,vhigh,low,4,2,big,high,unacc,unacc,H2,unacc,,capacity of 2
+407,vhigh,low,5more,2,small,high,unacc,unacc,H2,unacc,,capacity of 2
+1441,low,high,3,4,small,med,acc,unacc,H6,acc,150,score threshold
+1404,low,high,2,2,small,low,unacc,unacc,H1,unacc,,low safety
+1325,low,vhigh,3,2,small,high,unacc,unacc,H2,unacc,,capacity of 2
+922,med,vhigh,4,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+1113,med,med,3,2,big,low,unacc,unacc,H1,unacc,,low safety
+108,vhigh,high,2,2,small,low,unacc,unacc,H1,unacc,,low safety
+1593,low,med,5more,2,small,low,unacc,unacc,H1,unacc,,low safety
+644,high,high,5more,more,med,high,acc,acc,H7,acc,190,score threshold
+392,vhigh,low,4,4,med,high,acc,acc,H7,acc,205,score threshold
+1425,low,high,2,more,med,low,unacc,unacc,H1,unacc,,low safety
+400,vhigh,low,4,more,med,med,acc,acc,H7,acc,175,score threshold
+1400,low,vhigh,5more,more,med,high,acc,acc,H7,good,215,score threshold
+1301,low,vhigh,2,2,med,high,unacc,unacc,H2,unacc,,capacity of 2
+1414,low,high,2,4,small,med,acc,unacc,H6,unacc,140,score threshold
+513,high,vhigh,5more,2,small,low,unacc,unacc,H1,unacc,,low safety
+1407,low,high,2,2,med,low,unacc,unacc,H1,unacc,,low safety
+854,high,low,5more,4,big,high,acc,acc,H7,good,240,score threshold
+68,vhigh,vhigh,4,4,med,high,unacc,acc,H7,unacc,130,score threshold
+528,high,vhigh,5more,4,big,low,unacc,unacc,H1,unacc,,low safety
+416,vhigh,low,5more,4,small,high,acc,acc,H7,acc,185,score threshold
+92,vhigh,vhigh,5more,4,small,high,unacc,unacc,H3,unacc,110,score threshold
+153,vhigh,high,3,more,small,low,unacc,unacc,H1,unacc,,low safety
+615,high,high,4,more,med,low,unacc,unacc,H1,unacc,,low safety
+815,high,low,4,2,med,high,unacc,unacc,H2,unacc,,capacity of 2
+1007,med,high,3,2,big,high,unacc,unacc,H2,unacc,,capacity of 2
+1166,med,med,5more,2,med,high,unacc,unacc,H2,unacc,,capacity of 2
+1492,low,high,5more,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+1617,low,med,5more,more,big,low,unacc,unacc,H1,unacc,,low safety
+1471,low,high,4,4,med,med,acc,acc,H7,acc,190,score threshold
+1089,med,med,2,4,small,low,unacc,unacc,H1,unacc,,low safety
+271,vhigh,med,4,2,small,med,unacc,unacc,H2,unacc,,capacity of 2
+832,high,low,4,more,med,med,acc,acc,H7,acc,200,score threshold
+1629,low,low,2,4,small,low,unacc,unacc,H1,unacc,,low safety
+1320,low,vhigh,2,more,big,low,unacc,unacc,H1,unacc,,low safety
+1676,low,low,4,2,small,high,unacc,unacc,H2,unacc,,capacity of 2
+1244,med,low,4,2,small,high,unacc,unacc,H2,unacc,,capacity of 2
+1105,med,med,2,more,big,med,acc,acc,H7,acc,180,score threshold
+1231,med,low,3,4,big,med,good,good,H5,acc,205,score threshold
+1129,med,med,3,more,med,med,acc,acc,H7,acc,180,score threshold
+1178,med,med,5more,4,big,high,vgood,vgood,H4,good,240,score threshold
+653,high,med,2,2,med,high,unacc,unacc,H2,unacc,,capacity of 2
+431,vhigh,low,5more,more,big,high,acc,acc,H7,good,225,score threshold
+1626,low,low,2,2,big,low,unacc,unacc,H1,unacc,,low safety
+1397,low,vhigh,5more,more,small,high,acc,acc,H7,acc,195,score threshold
+0,vhigh,vhigh,2,2,small,low,unacc,unacc,H1,unacc,,low safety
+1001,med,high,3,2,small,high,unacc,unacc,H2,unacc,,capacity of 2
+1279,med,low,5more,4,small,med,acc,acc,H7,acc,195,score threshold
+1489,low,high,5more,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+105,vhigh,vhigh,5more,more,big,low,unacc,unacc,H1,unacc,,low safety
+182,vhigh,high,4,more,small,high,unacc,unacc,H3,unacc,145,score threshold
+1024,med,high,3,more,big,med,acc,acc,H7,acc,165,score threshold
+90,vhigh,vhigh,5more,4,small,low,unacc,unacc,H1,unacc,,low safety
+1447,low,high,3,4,big,med,acc,acc,H7,acc,180,score threshold
+817,high,low,4,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+864,med,vhigh,2,2,small,low,unacc,unacc,H1,unacc,,low safety
+821,high,low,4,4,small,high,acc,acc,H7,good,210,score threshold
+1625,low,low,2,2,med,high,unacc,unacc,H2,unacc,,capacity of 2
+1079,med,high,5more,more,big,high,acc,acc,H7,good,225,score threshold
+1411,low,high,2,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+114,vhigh,high,2,2,big,low,unacc,unacc,H1,unacc,,low safety
+1654,low,low,3,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+968,med,vhigh,5more,more,med,high,acc,acc,H7,acc,190,score threshold
+646,high,high,5more,more,big,med,acc,unacc,H3,acc,160,score threshold
+974,med,high,2,2,small,high,unacc,unacc,H2,unacc,,capacity of 2
+1318,low,vhigh,2,more,med,med,unacc,acc,H7,unacc,145,score threshold
+1606,low,med,5more,4,med,med,good,good,H5,good,215,score threshold
+216,vhigh,med,2,2,small,low,unacc,unacc,H1,unacc,,low safety
+257,vhigh,med,3,4,med,high,acc,acc,H7,acc,160,score threshold
+575,high,high,3,2,big,high,unacc,unacc,H2,unacc,,capacity of 2
+238,vhigh,med,2,more,med,med,unacc,acc,H7,unacc,120,score threshold
+1128,med,med,3,more,med,low,unacc,unacc,H1,unacc,,low safety
+960,med,vhigh,5more,4,big,low,unacc,unacc,H1,unacc,,low safety
+1621,low,low,2,2,small,med,unacc,unacc,H2,unacc,,capacity of 2
+307,vhigh,med,5more,4,small,med,unacc,acc,H7,unacc,120,score threshold
+1042,med,high,4,4,big,med,acc,acc,H7,acc,175,score threshold
+537,high,vhigh,5more,more,big,low,unacc,unacc,H1,unacc,,low safety
+1317,low,vhigh,2,more,med,low,unacc,unacc,H1,unacc,,low safety
+1594,low,med,5more,2,small,med,unacc,unacc,H2,unacc,,capacity of 2
+564,high,high,2,more,big,low,unacc,unacc,H1,unacc,,low safety
+467,high,vhigh,3,2,big,high,unacc,unacc,H2,unacc,,capacity of 2
+942,med,vhigh,4,more,big,low,unacc,unacc,H1,unacc,,low safety
+347,vhigh,low,2,more,med,high,acc,acc,H7,acc,185,score threshold
+217,vhigh,med,2,2,small,med,unacc,unacc,H2,unacc,,capacity of 2
+172,vhigh,high,4,4,small,med,unacc,unacc,H3,unacc,95,score threshold
+348,vhigh,low,2,more,big,low,unacc,unacc,H1,unacc,,low safety
+957,med,vhigh,5more,4,med,low,unacc,unacc,H1,unacc,,low safety
+1726,low,low,5more,more,big,med,good,good,H5,vgood,260,score threshold
+517,high,vhigh,5more,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+1385,low,vhigh,5more,2,big,high,unacc,unacc,H2,unacc,,capacity of 2
+982,med,high,2,4,small,med,unacc,unacc,H6,unacc,115,score threshold
+1153,med,med,4,more,small,med,acc,acc,H7,acc,180,score threshold
+1395,low,vhigh,5more,more,small,low,unacc,unacc,H1,unacc,,low safety
+834,high,low,4,more,big,low,unacc,unacc,H1,unacc,,low safety
+409,vhigh,low,5more,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+876,med,vhigh,2,4,med,low,unacc,unacc,H1,unacc,,low safety
+1609,low,med,5more,4,big,med,good,good,H5,good,225,score threshold
+509,high,vhigh,4,more,med,high,unacc,acc,H7,acc,165,score threshold
+1162,med,med,5more,2,small,med,unacc,unacc,H2,unacc,,capacity of 2
+1109,med,med,3,2,small,high,unacc,unacc,H2,unacc,,capacity of 2
+230,vhigh,med,2,4,med,high,acc,acc,H7,acc,150,score threshold
+850,high,low,5more,4,med,med,acc,acc,H7,acc,190,score threshold
+1110,med,med,3,2,med,low,unacc,unacc,H1,unacc,,low safety
+1248,med,low,4,2,big,low,unacc,unacc,H1,unacc,,low safety
+1026,med,high,4,2,small,low,unacc,unacc,H1,unacc,,low safety
+1233,med,low,3,more,small,low,unacc,unacc,H1,unacc,,low safety
+374,vhigh,low,3,more,med,high,acc,acc,H7,acc,195,score threshold
+823,high,low,4,4,med,med,acc,acc,H7,acc,190,score threshold
+1315,low,vhigh,2,more,small,med,unacc,unacc,H6,unacc,125,score threshold
+593,high,high,3,more,big,high,acc,acc,H7,acc,180,score threshold
+1074,med,high,5more,more,med,low,unacc,unacc,H1,unacc,,low safety
+397,vhigh,low,4,more,small,med,unacc,acc,H7,acc,155,score threshold
+553,high,high,2,4,med,med,unacc,unacc,H3,unacc,110,score threshold
+376,vhigh,low,3,more,big,med,acc,acc,H7,acc,165,score threshold
+1474,low,high,4,4,big,med,acc,acc,H7,acc,200,score threshold
+1346,low,vhigh,3,more,med,high,acc,acc,H7,acc,195,score threshold
+843,high,low,5more,2,big,low,unacc,unacc,H1,unacc,,low safety
+598,high,high,4,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+256,vhigh,med,3,4,med,med,unacc,acc,H7,unacc,120,score threshold
+588,high,high,3,more,med,low,unacc,unacc,H1,unacc,,low safety
+1213,med,low,2,more,big,med,good,good,H5,acc,205,score threshold
+781,high,low,2,more,big,med,acc,acc,H7,acc,180,score threshold
+888,med,vhigh,2,more,big,low,unacc,unacc,H1,unacc,,low safety
+698,high,med,3,more,med,high,acc,acc,H7,acc,195,score threshold
+1216,med,low,3,2,small,med,unacc,unacc,H2,unacc,,capacity of 2
+595,high,high,4,2,small,med,unacc,unacc,H2,unacc,,capacity of 2
+964,med,vhigh,5more,more,small,med,unacc,acc,H7,unacc,130,score threshold
+1392,low,vhigh,5more,4,big,low,unacc,unacc,H1,unacc,,low safety
+746,high,med,5more,4,big,high,acc,acc,H7,good,215,score threshold
+342,vhigh,low,2,more,small,low,unacc,unacc,H1,unacc,,low safety
+1193,med,low,2,2,med,high,unacc,unacc,H2,unacc,,capacity of 2
+95,vhigh,vhigh,5more,4,med,high,unacc,acc,H7,unacc,130,score threshold
+40,vhigh,vhigh,3,4,med,med,unacc,unacc,H3,unacc,70,score threshold
+794,high,low,3,4,small,high,acc,acc,H7,acc,190,score threshold
+930,med,vhigh,4,4,med,low,unacc,unacc,H1,unacc,,low safety
+391,vhigh,low,4,4,med,med,acc,acc,H7,acc,165,score threshold
+9,vhigh,vhigh,2,4,small,low,unacc,unacc,H1,unacc,,low safety
+34,vhigh,vhigh,3,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+825,high,low,4,4,big,low,unacc,unacc,H1,unacc,,low safety
+1303,low,vhigh,2,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+907,med,vhigh,3,4,big,med,acc,acc,H7,unacc,130,score threshold
+52,vhigh,vhigh,3,more,big,med,unacc,unacc,H3,unacc,90,score threshold
+1307,low,vhigh,2,4,small,high,acc,acc,H7,acc,155,score threshold
+911,med,vhigh,3,more,small,high,acc,acc,H7,acc,150,score threshold
+600,high,high,4,2,big,low,unacc,unacc,H1,unacc,,low safety
+869,med,vhigh,2,2,med,high,unacc,unacc,H2,unacc,,capacity of 2
+429,vhigh,low,5more,more,big,low,unacc,unacc,H1,unacc,,low safety
+1500,low,high,5more,4,big,low,unacc,unacc,H1,unacc,,low safety
+1566,low,med,4,2,small,low,unacc,unacc,H1,unacc,,low safety
+1438,low,high,3,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+1458,low,high,4,2,small,low,unacc,unacc,H1,unacc,,low safety
+683,high,med,3,2,big,high,unacc,unacc,H2,unacc,,capacity of 2
+635,high,high,5more,4,med,high,acc,acc,H7,acc,180,score threshold
+1114,med,med,3,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+1635,low,low,2,4,big,low,unacc,unacc,H1,unacc,,low safety
+1257,med,low,4,4,big,low,unacc,unacc,H1,unacc,,low safety
+1588,low,med,4,more,med,med,good,good,H5,good,225,score threshold
+132,vhigh,high,2,more,big,low,unacc,unacc,H1,unacc,,low safety
+1470,low,high,4,4,med,low,unacc,unacc,H1,unacc,,low safety
+404,vhigh,low,4,more,big,high,acc,acc,H7,good,225,score threshold
+489,high,vhigh,4,2,med,low,unacc,unacc,H1,unacc,,low safety
+908,med,vhigh,3,4,big,high,acc,acc,H7,acc,170,score threshold
+521,high,vhigh,5more,2,big,high,unacc,unacc,H2,unacc,,capacity of 2
+1403,low,vhigh,5more,more,big,high,acc,acc,H7,good,225,score threshold
+268,vhigh,med,3,more,big,med,acc,acc,H7,unacc,140,score threshold
+143,vhigh,high,3,2,big,high,unacc,unacc,H2,unacc,,capacity of 2
+837,high,low,5more,2,small,low,unacc,unacc,H1,unacc,,low safety
+612,high,high,4,more,small,low,unacc,unacc,H1,unacc,,low safety
+904,med,vhigh,3,4,med,med,unacc,acc,H7,unacc,120,score threshold
+1112,med,med,3,2,med,high,unacc,unacc,H2,unacc,,capacity of 2
+1661,low,low,3,4,med,high,good,good,H5,vgood,260,score threshold
+117,vhigh,high,2,4,small,low,unacc,unacc,H1,unacc,,low safety
+1145,med,med,4,4,small,high,acc,acc,H7,good,210,score threshold
+603,high,high,4,4,small,low,unacc,unacc,H1,unacc,,low safety
+1485,low,high,5more,2,small,low,unacc,unacc,H1,unacc,,low safety
+738,high,med,5more,4,small,low,unacc,unacc,H1,unacc,,low safety
+1260,med,low,4,more,small,low,unacc,unacc,H1,unacc,,low safety
+1065,med,high,5more,4,med,low,unacc,unacc,H1,unacc,,low safety
+841,high,low,5more,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+94,vhigh,vhigh,5more,4,med,med,unacc,unacc,H3,unacc,90,score threshold
+460,high,vhigh,3,2,small,med,unacc,unacc,H2,unacc,,capacity of 2
+424,vhigh,low,5more,more,small,med,unacc,acc,H7,acc,155,score threshold
+933,med,vhigh,4,4,big,low,unacc,unacc,H1,unacc,,low safety
+1353,low,vhigh,4,2,med,low,unacc,unacc,H1,unacc,,low safety
+1693,low,low,4,more,small,med,acc,acc,H7,good,230,score threshold
+1378,low,vhigh,5more,2,small,med,unacc,unacc,H2,unacc,,capacity of 2
+1130,med,med,3,more,med,high,vgood,acc,H7,good,220,score threshold
+133,vhigh,high,2,more,big,med,unacc,unacc,H3,unacc,105,score threshold
+812,high,low,4,2,small,high,unacc,unacc,H2,unacc,,capacity of 2
+1409,low,high,2,2,med,high,unacc,unacc,H2,unacc,,capacity of 2
+945,med,vhigh,5more,2,small,low,unacc,unacc,H1,unacc,,low safety
+1455,low,high,3,more,big,low,unacc,unacc,H1,unacc,,low safety
+261,vhigh,med,3,more,small,low,unacc,unacc,H1,unacc,,low safety
+1527,low,med,2,4,big,low,unacc,unacc,H1,unacc,,low safety
+104,vhigh,vhigh,5more,more,med,high,unacc,acc,H7,unacc,140,score threshold
+1396,low,vhigh,5more,more,small,med,unacc,acc,H7,acc,155,score threshold
+677,high,med,3,2,small,high,unacc,unacc,H2,unacc,,capacity of 2
+506,high,vhigh,4,more,small,high,unacc,unacc,H3,unacc,145,score threshold
+634,high,high,5more,4,med,med,acc,unacc,H3,unacc,140,score threshold
+1192,med,low,2,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+304,vhigh,med,5more,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+1173,med,med,5more,4,med,low,unacc,unacc,H1,unacc,,low safety
+345,vhigh,low,2,more,med,low,unacc,unacc,H1,unacc,,low safety
+319,vhigh,med,5more,more,med,med,acc,acc,H7,acc,150,score threshold
+760,high,low,2,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+924,med,vhigh,4,2,big,low,unacc,unacc,H1,unacc,,low safety
+649,high,med,2,2,small,med,unacc,unacc,H2,unacc,,capacity of 2
+868,med,vhigh,2,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+62,vhigh,vhigh,4,2,big,high,unacc,unacc,H2,unacc,,capacity of 2
+1117,med,med,3,4,small,med,acc,unacc,H6,acc,150,score threshold
+976,med,high,2,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+1387,low,vhigh,5more,4,small,med,unacc,acc,H7,unacc,145,score threshold
+882,med,vhigh,2,more,small,low,unacc,unacc,H1,unacc,,low safety
+1337,low,vhigh,3,4,med,high,acc,acc,H7,acc,185,score threshold
+1220,med,low,3,2,med,high,unacc,unacc,H2,unacc,,capacity of 2
+1419,low,high,2,4,big,low,unacc,unacc,H1,unacc,,low safety
+1066,med,high,5more,4,med,med,acc,acc,H7,acc,165,score threshold
+845,high,low,5more,2,big,high,unacc,unacc,H2,unacc,,capacity of 2
+202,vhigh,high,5more,4,med,med,unacc,unacc,H3,unacc,115,score threshold
+288,vhigh,med,4,more,small,low,unacc,unacc,H1,unacc,,low safety
+371,vhigh,low,3,more,small,high,acc,acc,H7,acc,175,score threshold
+144,vhigh,high,3,4,small,low,unacc,unacc,H1,unacc,,low safety
+990,med,high,2,more,small,low,unacc,unacc,H1,unacc,,low safety
+1464,low,high,4,2,big,low,unacc,unacc,H1,unacc,,low safety
+1538,low,med,2,more,big,high,vgood,vgood,H4,good,245,score threshold
+927,med,vhigh,4,4,small,low,unacc,unacc,H1,unacc,,low safety
+1238,med,low,3,more,med,high,vgood,good,H5,good,245,score threshold
+1319,low,vhigh,2,more,med,high,acc,acc,H7,acc,185,score threshold
+61,vhigh,vhigh,4,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+1043,med,high,4,4,big,high,acc,acc,H7,good,215,score threshold
+978,med,high,2,2,big,low,unacc,unacc,H1,unacc,,low safety
+970,med,vhigh,5more,more,big,med,acc,acc,H7,acc,160,score threshold
+137,vhigh,high,3,2,small,high,unacc,unacc,H2,unacc,,capacity of 2
+258,vhigh,med,3,4,big,low,unacc,unacc,H1,unacc,,low safety
+290,vhigh,med,4,more,small,high,acc,acc,H7,acc,170,score threshold
+1630,low,low,2,4,small,med,acc,unacc,H6,acc,190,score threshold
+166,vhigh,high,4,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+28,vhigh,vhigh,3,2,small,med,unacc,unacc,H2,unacc,,capacity of 2
+362,vhigh,low,3,4,small,high,acc,acc,H7,acc,165,score threshold
+503,high,vhigh,4,4,big,high,unacc,acc,H7,acc,165,score threshold
+621,high,high,5more,2,small,low,unacc,unacc,H1,unacc,,low safety
+42,vhigh,vhigh,3,4,big,low,unacc,unacc,H1,unacc,,low safety
+53,vhigh,vhigh,3,more,big,high,unacc,acc,H7,unacc,130,score threshold
+46,vhigh,vhigh,3,more,small,med,unacc,unacc,H3,unacc,60,score threshold
+1336,low,vhigh,3,4,med,med,unacc,acc,H7,unacc,145,score threshold
+1688,low,low,4,4,med,high,vgood,vgood,H4,vgood,280,score threshold
+1032,med,high,4,2,big,low,unacc,unacc,H1,unacc,,low safety
+1696,low,low,4,more,med,med,good,good,H5,good,250,score threshold
+11,vhigh,vhigh,2,4,small,high,unacc,unacc,H3,unacc,80,score threshold
+1570,low,med,4,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+1547,low,med,3,2,big,high,unacc,unacc,H2,unacc,,capacity of 2
+1121,med,med,3,4,med,high,acc,acc,H7,good,210,score threshold
+928,med,vhigh,4,4,small,med,unacc,acc,H7,unacc,120,score threshold
+1012,med,high,3,4,med,med,unacc,acc,H7,unacc,145,score threshold
+1038,med,high,4,4,med,low,unacc,unacc,H1,unacc,,low safety
+1163,med,med,5more,2,small,high,unacc,unacc,H2,unacc,,capacity of 2
+1450,low,high,3,more,small,med,acc,unacc,H6,acc,160,score threshold
+1657,low,low,3,4,small,med,acc,unacc,H6,acc,200,score threshold
+991,med,high,2,more,small,med,unacc,unacc,H6,unacc,125,score threshold
+1295,med,low,5more,more,big,high,vgood,vgood,H4,vgood,275,score threshold
+1028,med,high,4,2,small,high,unacc,unacc,H2,unacc,,capacity of 2
+75,vhigh,vhigh,4,more,med,low,unacc,unacc,H1,unacc,,low safety
+248,vhigh,med,3,2,med,high,unacc,unacc,H2,unacc,,capacity of 2
+1481,low,high,4,more,med,high,vgood,acc,H7,good,240,score threshold
+419,vhigh,low,5more,4,med,high,acc,acc,H7,acc,205,score threshold
+1636,low,low,2,4,big,med,good,good,H5,good,220,score threshold
+125,vhigh,high,2,4,big,high,unacc,acc,H7,unacc,135,score threshold
+60,vhigh,vhigh,4,2,big,low,unacc,unacc,H1,unacc,,low safety
+1592,low,med,4,more,big,high,vgood,vgood,H4,vgood,275,score threshold
+169,vhigh,high,4,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+1170,med,med,5more,4,small,low,unacc,unacc,H1,unacc,,low safety
+1071,med,high,5more,more,small,low,unacc,unacc,H1,unacc,,low safety
+1159,med,med,4,more,big,med,acc,acc,H7,good,210,score threshold
+719,high,med,4,4,big,high,acc,acc,H7,good,215,score threshold
+1530,low,med,2,more,small,low,unacc,unacc,H1,unacc,,low safety
+1444,low,high,3,4,med,med,acc,acc,H7,acc,170,score threshold
+1152,med,med,4,more,small,low,unacc,unacc,H1,unacc,,low safety
+110,vhigh,high,2,2,small,high,unacc,unacc,H2,unacc,,capacity of 2
+1300,low,vhigh,2,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+245,vhigh,med,3,2,small,high,unacc,unacc,H2,unacc,,capacity of 2
+632,high,high,5more,4,small,high,acc,unacc,H3,acc,160,score threshold
+1052,med,high,4,more,big,high,acc,acc,H7,good,225,score threshold
+159,vhigh,high,3,more,big,low,unacc,unacc,H1,unacc,,low safety
+1472,low,high,4,4,med,high,vgood,acc,H7,good,230,score threshold
+1161,med,med,5more,2,small,low,unacc,unacc,H1,unacc,,low safety
+1611,low,med,5more,more,small,low,unacc,unacc,H1,unacc,,low safety
+796,high,low,3,4,med,med,unacc,acc,H7,acc,170,score threshold
+64,vhigh,vhigh,4,4,small,med,unacc,unacc,H3,unacc,70,score threshold
+856,high,low,5more,more,small,med,unacc,acc,H7,acc,180,score threshold
+469,high,vhigh,3,4,small,med,unacc,unacc,H3,unacc,75,score threshold
+986,med,high,2,4,med,high,acc,acc,H7,acc,175,score threshold
+1123,med,med,3,4,big,med,acc,acc,H7,acc,180,score threshold
+82,vhigh,vhigh,5more,2,small,med,unacc,unacc,H2,unacc,,capacity of 2
+393,vhigh,low,4,4,big,low,unacc,unacc,H1,unacc,,low safety
+529,high,vhigh,5more,4,big,med,unacc,unacc,H3,unacc,125,score threshold
+1665,low,low,3,more,small,low,unacc,unacc,H1,unacc,,low safety
+610,high,high,4,4,big,med,acc,unacc,H3,acc,150,score threshold
+1616,low,med,5more,more,med,high,vgood,vgood,H4,vgood,265,score threshold
+993,med,high,2,more,med,low,unacc,unacc,H1,unacc,,low safety
+520,high,vhigh,5more,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+1663,low,low,3,4,big,med,good,good,H5,good,230,score threshold
+57,vhigh,vhigh,4,2,med,low,unacc,unacc,H1,unacc,,low safety
+373,vhigh,low,3,more,med,med,acc,acc,H7,acc,155,score threshold
+547,high,high,2,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+1582,low,med,4,4,big,med,good,good,H5,good,225,score threshold
+1522,low,med,2,4,small,med,acc,unacc,H6,acc,165,score threshold
+77,vhigh,vhigh,4,more,med,high,unacc,acc,H7,unacc,140,score threshold
+605,high,high,4,4,small,high,acc,unacc,H3,acc,160,score threshold
+1718,low,low,5more,4,big,high,vgood,vgood,H4,vgood,290,score threshold
+89,vhigh,vhigh,5more,2,big,high,unacc,unacc,H2,unacc,,capacity of 2
+699,high,med,3,more,big,low,unacc,unacc,H1,unacc,,low safety
+1219,med,low,3,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+1583,low,med,4,4,big,high,vgood,vgood,H4,vgood,265,score threshold
+4,vhigh,vhigh,2,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+165,vhigh,high,4,2,med,low,unacc,unacc,H1,unacc,,low safety
+1277,med,low,5more,2,big,high,unacc,unacc,H2,unacc,,capacity of 2
+1090,med,med,2,4,small,med,acc,unacc,H6,unacc,140,score threshold
+118,vhigh,high,2,4,small,med,unacc,unacc,H3,unacc,65,score threshold
+1155,med,med,4,more,med,low,unacc,unacc,H1,unacc,,low safety
+461,high,vhigh,3,2,small,high,unacc,unacc,H2,unacc,,capacity of 2
+423,vhigh,low,5more,more,small,low,unacc,unacc,H1,unacc,,low safety
+870,med,vhigh,2,2,big,low,unacc,unacc,H1,unacc,,low safety
+306,vhigh,med,5more,4,small,low,unacc,unacc,H1,unacc,,low safety
+895,med,vhigh,3,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+1690,low,low,4,4,big,med,good,good,H5,good,250,score threshold
+527,high,vhigh,5more,4,med,high,unacc,acc,H7,acc,155,score threshold
+1613,low,med,5more,more,small,high,good,good,H5,good,245,score threshold
+1659,low,low,3,4,med,low,unacc,unacc,H1,unacc,,low safety
+711,high,med,4,4,small,low,unacc,unacc,H1,unacc,,low safety
+740,high,med,5more,4,small,high,acc,acc,H7,acc,185,score threshold
+389,vhigh,low,4,4,small,high,acc,acc,H7,acc,185,score threshold
+518,high,vhigh,5more,2,med,high,unacc,unacc,H2,unacc,,capacity of 2
+1302,low,vhigh,2,2,big,low,unacc,unacc,H1,unacc,,low safety
+1627,low,low,2,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+456,high,vhigh,2,more,big,low,unacc,unacc,H1,unacc,,low safety
+985,med,high,2,4,med,med,unacc,acc,H7,unacc,135,score threshold
+1143,med,med,4,4,small,low,unacc,unacc,H1,unacc,,low safety
+905,med,vhigh,3,4,med,high,acc,acc,H7,acc,160,score threshold
+902,med,vhigh,3,4,small,high,acc,acc,H7,unacc,140,score threshold
+484,high,vhigh,3,more,big,med,unacc,unacc,H3,unacc,115,score threshold
+939,med,vhigh,4,more,med,low,unacc,unacc,H1,unacc,,low safety
+1691,low,low,4,4,big,high,vgood,vgood,H4,vgood,290,score threshold
+524,high,vhigh,5more,4,small,high,unacc,unacc,H3,unacc,135,score threshold
+846,high,low,5more,4,small,low,unacc,unacc,H1,unacc,,low safety
+936,med,vhigh,4,more,small,low,unacc,unacc,H1,unacc,,low safety
+93,vhigh,vhigh,5more,4,med,low,unacc,unacc,H1,unacc,,low safety
+1080,med,med,2,2,small,low,unacc,unacc,H1,unacc,,low safety
+836,high,low,4,more,big,high,acc,acc,H7,good,250,score threshold
+879,med,vhigh,2,4,big,low,unacc,unacc,H1,unacc,,low safety
+805,high,low,3,more,med,med,acc,acc,H7,acc,180,score threshold
+631,high,high,5more,4,small,med,unacc,unacc,H3,unacc,120,score threshold
+1174,med,med,5more,4,med,med,acc,acc,H7,acc,190,score threshold
+577,high,high,3,4,small,med,unacc,unacc,H3,unacc,100,score threshold
+582,high,high,3,4,big,low,unacc,unacc,H1,unacc,,low safety
+724,high,med,4,more,med,med,acc,acc,H7,acc,175,score threshold
+1188,med,low,2,2,small,low,unacc,unacc,H1,unacc,,low safety
+958,med,vhigh,5more,4,med,med,acc,acc,H7,unacc,140,score threshold
+1144,med,med,4,4,small,med,acc,acc,H7,acc,170,score threshold
+38,vhigh,vhigh,3,4,small,high,unacc,unacc,H3,unacc,90,score threshold
+1056,med,high,5more,2,med,low,unacc,unacc,H1,unacc,,low safety
+1364,low,vhigh,4,4,med,high,acc,acc,H7,acc,205,score threshold
+102,vhigh,vhigh,5more,more,med,low,unacc,unacc,H1,unacc,,low safety
+33,vhigh,vhigh,3,2,big,low,unacc,unacc,H1,unacc,,low safety
+1033,med,high,4,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+229,vhigh,med,2,4,med,med,unacc,acc,H7,unacc,110,score threshold
+638,high,high,5more,4,big,high,acc,acc,H7,acc,190,score threshold
+1401,low,vhigh,5more,more,big,low,unacc,unacc,H1,unacc,,low safety
+1250,med,low,4,2,big,high,unacc,unacc,H2,unacc,,capacity of 2
+645,high,high,5more,more,big,low,unacc,unacc,H1,unacc,,low safety
+1031,med,high,4,2,med,high,unacc,unacc,H2,unacc,,capacity of 2
+1509,low,high,5more,more,big,low,unacc,unacc,H1,unacc,,low safety
+1297,low,vhigh,2,2,small,med,unacc,unacc,H2,unacc,,capacity of 2
+967,med,vhigh,5more,more,med,med,acc,acc,H7,acc,150,score threshold
+784,high,low,3,2,small,med,unacc,unacc,H2,unacc,,capacity of 2
+236,vhigh,med,2,more,small,high,unacc,acc,H7,unacc,140,score threshold
+223,vhigh,med,2,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+1211,med,low,2,more,med,high,good,good,H5,good,235,score threshold
+1029,med,high,4,2,med,low,unacc,unacc,H1,unacc,,low safety
+545,high,high,2,2,med,high,unacc,unacc,H2,unacc,,capacity of 2
+824,high,low,4,4,med,high,acc,acc,H7,good,230,score threshold
+516,high,vhigh,5more,2,med,low,unacc,unacc,H1,unacc,,low safety
+1341,low,vhigh,3,more,small,low,unacc,unacc,H1,unacc,,low safety
+1115,med,med,3,2,big,high,unacc,unacc,H2,unacc,,capacity of 2
+145,vhigh,high,3,4,small,med,unacc,unacc,H3,unacc,75,score threshold
+1281,med,low,5more,4,med,low,unacc,unacc,H1,unacc,,low safety
+1016,med,high,3,4,big,high,acc,acc,H7,acc,195,score threshold
+1367,low,vhigh,4,4,big,high,acc,acc,H7,good,215,score threshold
+183,vhigh,high,4,more,med,low,unacc,unacc,H1,unacc,,low safety
+1448,low,high,3,4,big,high,vgood,acc,H7,good,220,score threshold
+1006,med,high,3,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+1484,low,high,4,more,big,high,vgood,acc,H7,good,250,score threshold
+1096,med,med,2,4,big,med,acc,acc,H7,acc,170,score threshold
+1561,low,med,3,more,med,med,good,good,H5,acc,205,score threshold
+1493,low,high,5more,2,big,high,unacc,unacc,H2,unacc,,capacity of 2
+1624,low,low,2,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+176,vhigh,high,4,4,med,high,unacc,acc,H7,acc,155,score threshold
+938,med,vhigh,4,more,small,high,acc,acc,H7,acc,170,score threshold
+315,vhigh,med,5more,more,small,low,unacc,unacc,H1,unacc,,low safety
+468,high,vhigh,3,4,small,low,unacc,unacc,H1,unacc,,low safety
+1432,low,high,3,2,small,med,unacc,unacc,H2,unacc,,capacity of 2
+266,vhigh,med,3,more,med,high,acc,acc,H7,acc,170,score threshold
+1381,low,vhigh,5more,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+1704,low,low,5more,2,med,low,unacc,unacc,H1,unacc,,low safety
+1587,low,med,4,more,med,low,unacc,unacc,H1,unacc,,low safety
+97,vhigh,vhigh,5more,4,big,med,unacc,unacc,H3,unacc,100,score threshold
+1422,low,high,2,more,small,low,unacc,unacc,H1,unacc,,low safety
+280,vhigh,med,4,4,small,med,unacc,acc,H7,unacc,120,score threshold
+542,high,high,2,2,small,high,unacc,unacc,H2,unacc,,capacity of 2
+679,high,med,3,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+979,med,high,2,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+45,vhigh,vhigh,3,more,small,low,unacc,unacc,H1,unacc,,low safety
+1720,low,low,5more,more,small,med,acc,acc,H7,good,230,score threshold
+1511,low,high,5more,more,big,high,vgood,acc,H7,good,250,score threshold
+508,high,vhigh,4,more,med,med,unacc,unacc,H3,unacc,125,score threshold
+737,high,med,5more,2,big,high,unacc,unacc,H2,unacc,,capacity of 2
+579,high,high,3,4,med,low,unacc,unacc,H1,unacc,,low safety
+1413,low,high,2,4,small,low,unacc,unacc,H1,unacc,,low safety
+1327,low,vhigh,3,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+191,vhigh,high,5more,2,small,high,unacc,unacc,H2,unacc,,capacity of 2
+1552,low,med,3,4,med,med,acc,good,H5,acc,195,score threshold
+1486,low,high,5more,2,small,med,unacc,unacc,H2,unacc,,capacity of 2
+444,high,vhigh,2,4,med,low,unacc,unacc,H1,unacc,,low safety
+1018,med,high,3,more,small,med,unacc,unacc,H6,unacc,135,score threshold
+1689,low,low,4,4,big,low,unacc,unacc,H1,unacc,,low safety
+1469,low,high,4,4,small,high,acc,acc,H7,good,210,score threshold
+983,med,high,2,4,small,high,acc,acc,H7,acc,155,score threshold
+204,vhigh,high,5more,4,big,low,unacc,unacc,H1,unacc,,low safety
+194,vhigh,high,5more,2,med,high,unacc,unacc,H2,unacc,,capacity of 2
+906,med,vhigh,3,4,big,low,unacc,unacc,H1,unacc,,low safety
+1273,med,low,5more,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+493,high,vhigh,4,2,big,med,unacc,unacc,H2,unacc,,capacity of 2
+71,vhigh,vhigh,4,4,big,high,unacc,acc,H7,unacc,140,score threshold
+1540,low,med,3,2,small,med,unacc,unacc,H2,unacc,,capacity of 2
+1136,med,med,4,2,small,high,unacc,unacc,H2,unacc,,capacity of 2
+98,vhigh,vhigh,5more,4,big,high,unacc,acc,H7,unacc,140,score threshold
+1375,low,vhigh,4,more,big,med,acc,acc,H7,acc,185,score threshold
+1670,low,low,3,more,med,high,vgood,good,H5,vgood,270,score threshold
+451,high,vhigh,2,more,small,med,unacc,unacc,H3,unacc,75,score threshold
+206,vhigh,high,5more,4,big,high,unacc,acc,H7,acc,165,score threshold
+1462,low,high,4,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+1287,med,low,5more,more,small,low,unacc,unacc,H1,unacc,,low safety
+996,med,high,2,more,big,low,unacc,unacc,H1,unacc,,low safety
+658,high,med,2,4,small,med,unacc,unacc,H6,unacc,115,score threshold
+189,vhigh,high,5more,2,small,low,unacc,unacc,H1,unacc,,low safety
+1140,med,med,4,2,big,low,unacc,unacc,H1,unacc,,low safety
+1072,med,high,5more,more,small,med,unacc,acc,H7,acc,155,score threshold
+1412,low,high,2,2,big,high,unacc,unacc,H2,unacc,,capacity of 2
+900,med,vhigh,3,4,small,low,unacc,unacc,H1,unacc,,low safety
+729,high,med,5more,2,small,low,unacc,unacc,H1,unacc,,low safety
+322,vhigh,med,5more,more,big,med,acc,acc,H7,acc,160,score threshold
+1111,med,med,3,2,med,med,unacc,unacc,H2,unacc,,capacity of 2
+1685,low,low,4,4,small,high,good,good,H5,vgood,260,score threshold
+36,vhigh,vhigh,3,4,small,low,unacc,unacc,H1,unacc,,low safety
+1571,low,med,4,2,med,high,unacc,unacc,H2,unacc,,capacity of 2
+1497,low,high,5more,4,med,low,unacc,unacc,H1,unacc,,low safety
+84,vhigh,vhigh,5more,2,med,low,unacc,unacc,H1,unacc,,low safety
+387,vhigh,low,4,4,small,low,unacc,unacc,H1,unacc,,low safety
+273,vhigh,med,4,2,med,low,unacc,unacc,H1,unacc,,low safety
+381,vhigh,low,4,2,med,low,unacc,unacc,H1,unacc,,low safety
+1230,med,low,3,4,big,low,unacc,unacc,H1,unacc,,low safety
+1721,low,low,5more,more,small,high,good,good,H5,vgood,270,score threshold
+1602,low,med,5more,4,small,low,unacc,unacc,H1,unacc,,low safety
+474,high,vhigh,3,4,big,low,unacc,unacc,H1,unacc,,low safety
+526,high,vhigh,5more,4,med,med,unacc,unacc,H3,unacc,115,score threshold
+1467,low,high,4,4,small,low,unacc,unacc,H1,unacc,,low safety
+606,high,high,4,4,med,low,unacc,unacc,H1,unacc,,low safety
+80,vhigh,vhigh,4,more,big,high,unacc,acc,H7,acc,150,score threshold
+79,vhigh,vhigh,4,more,big,med,unacc,unacc,H3,unacc,110,score threshold
+1658,low,low,3,4,small,high,good,good,H5,good,240,score threshold
+742,high,med,5more,4,med,med,acc,acc,H7,acc,165,score threshold
+532,high,vhigh,5more,more,small,med,unacc,unacc,H3,unacc,105,score threshold
+476,high,vhigh,3,4,big,high,unacc,acc,H7,unacc,145,score threshold
+1262,med,low,4,more,small,high,good,good,H5,good,245,score threshold
+1706,low,low,5more,2,med,high,unacc,unacc,H2,unacc,,capacity of 2
+944,med,vhigh,4,more,big,high,acc,acc,H7,acc,200,score threshold
+1217,med,low,3,2,small,high,unacc,unacc,H2,unacc,,capacity of 2
+1187,med,med,5more,more,big,high,vgood,vgood,H4,good,250,score threshold
+1501,low,high,5more,4,big,med,acc,acc,H7,acc,200,score threshold
+1518,low,med,2,2,big,low,unacc,unacc,H1,unacc,,low safety
+50,vhigh,vhigh,3,more,med,high,unacc,acc,H7,unacc,120,score threshold
+1137,med,med,4,2,med,low,unacc,unacc,H1,unacc,,low safety
+1513,low,med,2,2,small,med,unacc,unacc,H2,unacc,,capacity of 2
+287,vhigh,med,4,4,big,high,acc,acc,H7,acc,190,score threshold
+1226,med,low,3,4,small,high,good,good,H5,good,215,score threshold
+310,vhigh,med,5more,4,med,med,acc,acc,H7,unacc,140,score threshold
+458,high,vhigh,2,more,big,high,unacc,acc,H7,unacc,145,score threshold

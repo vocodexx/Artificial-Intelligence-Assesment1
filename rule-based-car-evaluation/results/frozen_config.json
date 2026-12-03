@@ -1,0 +1,24 @@
+{
+  "selected": {
+    "hierarchical": "H3",
+    "weighted": "W2"
+  },
+  "selection": "highest development macro-F1, then accuracy, then first predefined candidate",
+  "seed": 42,
+  "test_size": 0.3,
+  "hashes": {
+    "data/car.data": "b703a9ac69f11e64ce8c223c0a40de4d2e9d769f7fb20be5f8f2e8a619893d83",
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/evaluation.py": "63ec57f51109729e277dd956a18fdd8dd95d79758ad205dcae1ca1867f6d0578",
+    "src/hierarchical_rules.py": "ea4bdaefaa136026224d4733fc35b2e824ecbf4f126023fe6014146a7cd73c81",
+    "src/validation.py": "9d82b097b9fe98dabd98b7bb406f1dd2860338b9ef7479b4f62cf6a19e68f6f6",
+    "src/weighted_rules.py": "e0a7c6a8d492d895e5484958d1f5efb6146a3cb21e1ec5de93b45c6748984e22"
+  },
+  "split_hashes": {
+    "development_indices.csv": "cb193fc286cfb937aa6b295fe1a78681e7808e76d24c87987434324d8fce7fe7",
+    "test_indices.csv": "5c297acd88252f372fd37c16bc6f56fff070e5ab49c53c19e57bcc530333c2da"
+  },
+  "python": "3.13.5",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.8.0"
+}

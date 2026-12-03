@@ -1,0 +1,3 @@
+family,configuration,median_ms,min_ms,max_ms,repetitions
+hierarchical,H3,0.40659999999999996,0.4001,0.5029,30
+weighted,W2,0.5318,0.4725,0.912,30

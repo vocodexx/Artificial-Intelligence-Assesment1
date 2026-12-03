@@ -1,0 +1,5 @@
+row_index,buying,maint,doors,persons,lug_boot,safety,actual,hierarchical,matched_rule,weighted,weighted_score,weighted_reason
+1214,med,low,2,more,big,high,vgood,vgood,H4,good,245.0,score threshold
+68,vhigh,vhigh,4,4,med,high,unacc,acc,H7,unacc,130.0,score threshold
+748,high,med,5more,more,small,med,unacc,acc,H7,acc,155.0,score threshold
+1726,low,low,5more,more,big,med,good,good,H5,vgood,260.0,score threshold
